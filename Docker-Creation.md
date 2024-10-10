@@ -63,6 +63,7 @@ These technologies come together to form a scalable, cloud-based deployment of a
 
 2. **Navigate to EC2 Service**:
    - In the AWS dashboard, search for **EC2** in the search bar and click on **EC2** under "Services."
+
 ![image](https://github.com/user-attachments/assets/fb06ea14-e07c-4c32-8e99-0fddd4304f29)
 
 3. **Launch a New Instance**:
@@ -81,6 +82,7 @@ These technologies come together to form a scalable, cloud-based deployment of a
 5. **Configure Key Pair (Authentication)**:
    - Create a new key pair if you don’t already have one, or choose an existing key pair. This will be used to SSH into your instance.
    - Save the `.pem` file securely, as you will need it to connect to the instance.
+
 ![image](https://github.com/user-attachments/assets/4891cc4e-e897-4b84-88cf-67c7e995cff0)
 ![image](https://github.com/user-attachments/assets/e6c8d3de-2e0c-4ae2-8ef0-e85ce99b5110)
 
@@ -116,6 +118,7 @@ These technologies come together to form a scalable, cloud-based deployment of a
       ```bash
       sudo apt update
       sudo apt upgrade
+
 ![image](https://github.com/user-attachments/assets/71f11098-9c98-4fe1-a932-0d1b025f50f5)
 ![image](https://github.com/user-attachments/assets/5916aa45-fdcd-48bb-87d6-9a01cf88b574)
       ```
@@ -197,6 +200,7 @@ After creating your Amazon EC2 instance and connecting via SSH, the next steps i
 
 7. **Verify the Deployment**:
    - Open your browser and navigate to `http://your-ec2-public-ip`. If everything is set up correctly, you should see the static content of your website being served by the Nginx Docker container.
+
 ![image](https://github.com/user-attachments/assets/ca7bbe43-43e9-4e36-97ad-317cd099f526)
 ![image](https://github.com/user-attachments/assets/6c0edfe8-4cae-44e9-9a50-8e147ea7ee6b)
 ![image](https://github.com/user-attachments/assets/df45049e-b5fd-4eb9-9b1d-50e82e93f2a9)
@@ -210,6 +214,7 @@ After creating your Amazon EC2 instance and connecting via SSH, the next steps i
      ```bash
      sudo docker stop <container-id>
      ```
+
 ![image](https://github.com/user-attachments/assets/e753c48c-9af1-41a3-9d9b-956b11dbb442)
 
 This concludes Part 2.
