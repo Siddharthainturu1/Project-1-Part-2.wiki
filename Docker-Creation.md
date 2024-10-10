@@ -194,13 +194,12 @@ After creating your Amazon EC2 instance and connecting via SSH, the next steps i
    - Run the Docker container to serve your static website. Bind port 80 on the EC2 instance to port 80 in the container:
      ```bash
      sudo docker run -d -p 80:80 nginx-static-site
-   
+   ```
 ![image](https://github.com/user-attachments/assets/e0b1306e-d714-47fd-8e22-b94c6bdca923)
-  ```
+
 
 7. **Verify the Deployment**:
    - Open your browser and navigate to `http://your-ec2-public-ip`. If everything is set up correctly, you should see the static content of your website being served by the Nginx Docker container.
-
 
 ![image](https://github.com/user-attachments/assets/ca7bbe43-43e9-4e36-97ad-317cd099f526)
 ![image](https://github.com/user-attachments/assets/6c0edfe8-4cae-44e9-9a50-8e147ea7ee6b)
