@@ -35,10 +35,3 @@ When an Amazon EC2 instance stops running, several things happen:
 3. **Fees Incurred**:
    - **Elastic IP Costs**: There are no charges for using an Elastic IP address as long as it is associated with a running instance. However, if the Elastic IP is not associated with a running instance, you incur a small hourly charge.
    - **Rebooting Costs**: There are no charges specifically for rebooting an instance. However, you will incur charges for the resources (like EBS volumes) while the instance is running.
-
-4. **Learner Lab Environment**: 
-   - **Availability**: The functionality of creating an AMI and using Elastic IP addresses may depend on the specific configurations and restrictions of the learner lab environment. It's essential to check the lab guidelines or restrictions to determine if these features are accessible.
-
----
-
-These summaries should help you address the special issues for your project. If you need more detailed explanations or specific examples, feel free to ask!
