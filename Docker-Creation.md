@@ -201,6 +201,7 @@ After creating your Amazon EC2 instance and connecting via SSH, the next steps i
 7. **Verify the Deployment**:
    - Open your browser and navigate to `http://your-ec2-public-ip`. If everything is set up correctly, you should see the static content of your website being served by the Nginx Docker container.
 
+
 ![image](https://github.com/user-attachments/assets/ca7bbe43-43e9-4e36-97ad-317cd099f526)
 ![image](https://github.com/user-attachments/assets/6c0edfe8-4cae-44e9-9a50-8e147ea7ee6b)
 ![image](https://github.com/user-attachments/assets/df45049e-b5fd-4eb9-9b1d-50e82e93f2a9)
